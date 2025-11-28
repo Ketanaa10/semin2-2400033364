@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Git Quick Steps</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px; background:#f7fafc; color:#0f172a; }
+    .card { background:#fff; border:1px solid #e6e9ee; border-radius:10px; padding:16px; max-width:720px; margin:12px auto; box-shadow:0 6px 18px rgba(15,23,42,0.03); }
+    h1{margin:0 0 8px;font-size:18px}
+    p{margin:0 0 12px;color:#475569}
+    pre{background:#0f172a;color:#f8fafc;padding:12px;border-radius:8px;overflow:auto;}
+    .cmd-row{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+    button{border:0;padding:8px 10px;border-radius:8px;background:#0ea5a4;color:white;cursor:pointer}
+    small{color:#64748b}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Quick Git Repo Setup</h1>
+    <p>Run these commands inside your project folder (replace `YOUR_URL` with the GitHub URL).</p>
+
+    <div class="cmd-row">
+      <pre id="c1">git init</pre>
+      <button data-target="c1">Copy</button>
+    </div>
+
+    <div class="cmd-row">
+      <pre id="c2">git add .</pre>
+      <button data-target="c2">Copy</button>
+    </div>
+
+    <div class="cmd-row">
+      <pre id="c3">git commit -m "Initial commit"</pre>
+      <button data-target="c3">Copy</button>
+    </div>
+
+    <div class="cmd-row">
+      <pre id="c4">git remote add origin https://github.com/YOUR_USERNAME/my-app.git</pre>
+      <button data-target="c4">Copy</button>
+    </div>
+
+    <div class="cmd-row">
+      <pre id="c5">git branch -M main</pre>
+      <button data-target="c5">Copy</button>
+    </div>
+
+    <div class="cmd-row">
+      <pre id="c6">git push -u origin m
